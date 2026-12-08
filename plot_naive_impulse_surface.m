@@ -16,7 +16,7 @@ Cy = 2;
 
 % Which dimension of impulse to plot
 % 2,3,4 for X,Y,Z
-DIMENSION = 4;
+DIMENSION = 3;
 
 % Directory to impulse files
 full_direc = bin_rn_direc + "/bezier_impulses/";
@@ -35,8 +35,11 @@ end
 colmap = hsv(1600);
 
 % Create new 3D plot
-figure;
+figure(Name="Impulse functions");
 plot3(0,0,0);
+xlabel("Time");
+ylabel("Bin #");
+zlabel("X/Y/Z");
 hold on
 % Loop over files
 for i = 0:Cx:1599
